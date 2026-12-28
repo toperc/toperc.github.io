@@ -1,0 +1,268 @@
+{
+  "updated": "2026-12-28",
+  "groups": [
+    {
+      "id": "crawler",
+      "es": "Crawler y rutas",
+      "en": "Crawler and trails",
+      "vehicles": [
+        {
+          "id": "yikong-4107-pro",
+          "name": "Yikong 4107 Pro",
+          "scale": "1/10",
+          "type": {
+            "es": "Crawler",
+            "en": "Crawler"
+          },
+          "desc": {
+            "es": "Mi proyecto de montaña: piezas diseñadas e impresas en 3D, ruedas y electrónica propia. Ahora monta un motor JRM.",
+            "en": "My trail project: custom 3D-printed parts, wheels and electronics. It now runs a JRM motor."
+          },
+          "model": "yikong-4107-pro",
+          "video": "C1IK4DAltfE",
+          "image": "/img/garage/yikong-4107-pro.webp"
+        }
+      ]
+    },
+    {
+      "id": "offroad",
+      "es": "Todoterreno, saltos y buggy",
+      "en": "Off-road, bashing and buggies",
+      "vehicles": [
+        {
+          "id": "traxxas-maxx-v2",
+          "name": "Traxxas Maxx V2",
+          "scale": "1/10",
+          "type": {
+            "es": "Monster truck",
+            "en": "Monster truck"
+          },
+          "desc": {
+            "es": "El Maxx que saco a rodar por bosque y skatepark. Una base para probar electrónica, suspensiones y resistencia.",
+            "en": "The Maxx I take to the forest and skatepark. A platform for testing electronics, suspension and durability."
+          },
+          "model": "traxxas-maxx-v2",
+          "image": "/img/garage/traxxas-maxx-v2.webp"
+        },
+        {
+          "id": "team-corally-furago-6",
+          "name": "Team Corally Furago 6",
+          "scale": "1/8",
+          "type": {
+            "es": "Monster truck",
+            "en": "Monster truck"
+          },
+          "desc": {
+            "es": "Pendiente de pasar por el canal con su review y pruebas de conducción.",
+            "en": "Waiting for its channel review and driving tests."
+          }
+        },
+        {
+          "id": "team-corally-python-6s",
+          "name": "Team Corally Python 6S",
+          "scale": "1/8",
+          "type": {
+            "es": "Buggy",
+            "en": "Buggy"
+          },
+          "desc": {
+            "es": "Buggy con el que he probado distintas baterías y mejoras de refrigeración del motor.",
+            "en": "A buggy I have used to test different batteries and motor cooling upgrades."
+          },
+          "model": "team-corally-python-6s",
+          "video": "ZVr_d3hI5iM",
+          "image": "/img/garage/team-corally-python-6s.webp"
+        },
+        {
+          "id": "jiusi-sc10",
+          "name": "JIUSI SC10",
+          "scale": "1/10",
+          "type": {
+            "es": "Stadium truck",
+            "en": "Stadium truck"
+          },
+          "desc": {
+            "es": "La unidad Black Lightning Edition que estoy probando para una review de TopeRC.",
+            "en": "The Black Lightning Edition unit I am testing for a TopeRC review."
+          },
+          "image": "/img/garage/jiusi-sc10.webp"
+        },
+        {
+          "id": "rlaarlo-omni-terminator",
+          "name": "Rlaarlo Omni Terminator",
+          "scale": "Mini 1/10",
+          "type": {
+            "es": "Monster truck",
+            "en": "Monster truck"
+          },
+          "desc": {
+            "es": "He reforzado la carrocería y cambiado el variador; en la web están las pruebas y las modificaciones.",
+            "en": "I've reinforced the body and changed the ESC. The website has my tests and modifications."
+          },
+          "model": "rlaarlo-omni-terminator",
+          "video": "EDj72jlW7t0",
+          "image": "/img/garage/rlaarlo-omni-terminator.webp"
+        },
+        {
+          "id": "tekno-eb410-2",
+          "name": "Tekno EB410.2",
+          "scale": "1/10",
+          "type": {
+            "es": "Buggy de competición",
+            "en": "Competition buggy"
+          },
+          "desc": {
+            "es": "Mi proyecto de buggy eléctrico de competición, con montaje y preparación de carrocería.",
+            "en": "My electric competition buggy project, with assembly and body preparation."
+          },
+          "body": true,
+          "image": "/img/garage/tekno-eb410-2.webp"
+        },
+        {
+          "id": "wltoys-124017",
+          "name": "WLtoys 124017",
+          "scale": "1/12",
+          "type": {
+            "es": "Buggy",
+            "en": "Buggy"
+          },
+          "desc": {
+            "es": "Uno de los coches más trabajados del canal: recambios, mejoras y una conversión con chasis propio de carbono.",
+            "en": "One of the channel's most extensively worked-on cars: parts, upgrades and a custom carbon-chassis conversion."
+          },
+          "model": "wltoys-124017",
+          "video": "vWmrFqEgpYI",
+          "image": "/img/garage/wltoys-124017.webp"
+        }
+      ]
+    },
+    {
+      "id": "asfalto",
+      "es": "Circuito y asfalto",
+      "en": "On-road and touring",
+      "vehicles": [
+        {
+          "id": "serpent-gte",
+          "name": "Serpent GT-E",
+          "scale": "1/8",
+          "type": {
+            "es": "GT eléctrico",
+            "en": "Electric GT"
+          },
+          "desc": {
+            "es": "GT de pista con electrónica y transmisión modificadas. Lo he llevado al circuito para conocerlo mejor.",
+            "en": "An on-road GT with upgraded electronics and drivetrain, taken to the track for testing."
+          },
+          "model": "serpent-gte",
+          "video": "2KXMhFCquSg",
+          "image": "/img/garage/serpent-gte.webp"
+        },
+        {
+          "id": "tamiya-tt02",
+          "name": "Tamiya TT-02",
+          "scale": "1/10",
+          "type": {
+            "es": "Touring",
+            "en": "Touring"
+          },
+          "desc": {
+            "es": "Un clásico para aprender montaje, preparación y pintura de carrocerías. He pintado la Raikiri de mi unidad.",
+            "en": "A classic for learning assembly, setup and body painting. I painted the Raikiri body for my car."
+          },
+          "model": "tamiya-tt02",
+          "video": "no6KADIuxRA",
+          "image": "/img/garage/tamiya-tt02.webp"
+        },
+        {
+          "id": "xpress-execute-xq3s",
+          "name": "Xpress Execute XQ3S",
+          "scale": "1/10",
+          "type": {
+            "es": "Touring de competición",
+            "en": "Competition touring"
+          },
+          "desc": {
+            "es": "Chasis de pista para trabajar reglajes, carrocerías y rendimiento sobre asfalto.",
+            "en": "An on-road chassis for exploring setup, body shells and performance on tarmac."
+          },
+          "body": true,
+          "image": "/img/garage/xpress-execute-xq3s.webp"
+        },
+        {
+          "id": "serpent-medius-x20-2021",
+          "name": "Serpent Medius X20 2021",
+          "scale": "1/10",
+          "type": {
+            "es": "Touring eléctrico",
+            "en": "Electric touring"
+          },
+          "desc": {
+            "es": "Un segundo touring de competición para experimentar con reglajes mecánicos y electrónica.",
+            "en": "A second competition touring car for experimenting with mechanical setup and electronics."
+          },
+          "image": "/img/garage/serpent-medius-x20-2021.webp"
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "es": "Micro RC",
+      "en": "Micro RC",
+      "vehicles": [
+        {
+          "id": "losi-micro-b",
+          "name": "Losi Micro-B",
+          "scale": "1/24",
+          "type": {
+            "es": "Buggy",
+            "en": "Buggy"
+          },
+          "desc": {
+            "es": "Pequeño buggy para comparar conducción, maniobrabilidad y soluciones mecánicas a escala reducida.",
+            "en": "A small buggy for comparing driving, agility and mechanical solutions at a miniature scale."
+          },
+          "image": "/img/garage/losi-micro-b.webp"
+        },
+        {
+          "id": "wltoys-244016-v1",
+          "name": "WLtoys 244016 V1",
+          "scale": "1/24",
+          "type": {
+            "es": "Buggy",
+            "en": "Buggy"
+          },
+          "desc": {
+            "es": "El otro micro buggy de mi garaje, perfecto para una comparativa con el Micro-B.",
+            "en": "The other micro buggy in my garage, ideal for a comparison with the Micro-B."
+          },
+          "image": "/img/garage/wltoys-244016-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "moto",
+      "es": "Moto RC",
+      "en": "RC motorcycle",
+      "vehicles": [
+        {
+          "id": "losi-promoto-sm",
+          "name": "Losi Promoto-SM",
+          "scale": "1/4",
+          "type": {
+            "es": "Supermotard",
+            "en": "Supermoto"
+          },
+          "desc": {
+            "es": "Mi moto para asfalto. En el canal he compartido pruebas de conducción y baterías.",
+            "en": "My motorbike for tarmac. I've shared driving and battery tests on the channel."
+          },
+          "model": "losi-promoto-sm",
+          "video": "tUqVLImDZNo",
+          "image": "/img/garage/losi-promoto-sm.webp"
+        }
+      ]
+    }
+  ],
+  "updated_es": "28 de diciembre de 2026",
+  "updated_en": "28 December 2026"
+}
