@@ -55,7 +55,8 @@
           "desc": {
             "es": "Pendiente de pasar por el canal con su review y pruebas de conducción.",
             "en": "Waiting for its channel review and driving tests."
-          }
+          },
+          "image": "/img/garage/team-corally-furago-6.webp"
         },
         {
           "id": "team-corally-python-6s",
